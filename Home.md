@@ -2,4 +2,9 @@
 Frontendis otsustasime kasutada React frameworki, Backendis jooksutame npm serveri. Serveri paneme jooksma herokus ja andmebaasi toe saame ka sealt.
 
 # Meeskonna liikmete rollid
-Kõik meeskonna liikmed tegelevad esialgu samaaegselt ühe probleemiga. Hiljem kui asi rohkem käpas on, võime teha ülesannete jaotamist. Kõik meeskonna liikmed peaksid projekti panustama võrselt. Arendustööd teeme oma kodudest, fb ja githubi abil jagame ülesandeid.
+Praktikumi tundides arutame meeskonnaga läbi käesoleva nädala eesmärgid ja jagame need väiksemateks taskideks ja jaotame need meeskonna liikmete vahel võrdselt. Meeskonna liikmetel kohustused enne igat etappi:
+* Andreas - kontrollib lisatud võtete toimimise ja kordineerib parandusi
+* Karl - veenduda et jooksvate kontrollide eest saaksime maksimaalselt punkte, vigu leides teavitada nendest meeskonda
+* Pärt - vastutab rakenduse testkeskonna eest
+
+Kõik meeskonna liikmed peaksid projekti panustama võrselt. Arendustööd teeme oma kodudest, fb ja githubi abil jagame ülesandeid. projekti plaani saab näha Projectsi alt.
