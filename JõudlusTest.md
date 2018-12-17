@@ -6,6 +6,6 @@
          Maksimaalne: 252 ms
          Keskmine: 30 ms
 
-![](https://imgur.com/a/rHUP81g)
+[Jõudlustest 1](https://imgur.com/a/rHUP81g)
 
 
