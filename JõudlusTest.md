@@ -6,4 +6,6 @@
          Maksimaalne: 252 ms
          Keskmine: 30 ms
 
+![](https://imgur.com/vrvdise)
+
 
