@@ -7,5 +7,7 @@
          Keskmine: 30 ms
 
 [Jõudlustest 1](https://imgur.com/a/rHUP81g)
+[Jõudlustest 2](https://imgur.com/a/4baE5Ml)
+
 
 
